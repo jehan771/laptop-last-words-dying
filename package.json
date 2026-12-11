@@ -1,0 +1,1 @@
+{"description":"Writes the funniest one-line last words of a laptop dying at 1% battery to /output/entry.txt.","license":"MIT","main":"main.ts","name":"laptop-last-words-dying","private":true,"type":"module","version":"1.0.0"}
